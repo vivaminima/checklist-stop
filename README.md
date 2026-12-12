@@ -110,6 +110,7 @@ MIT. See [LICENSE](LICENSE). Copyright (c) 2026 Vivaminima.
 ## More from Vivaminima
 
 - **Checklist Stop Pro ($19)**, the paid edition of this tool, one-time payment on Gumroad: https://vivastory4.gumroad.com/l/checklist-stop-pro
+- **Pro - Everything ($49)**: all 16 Pro tools in one bundle, one payment: https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle
 
   <a href="https://vivastory4.gumroad.com/l/checklist-stop-pro"><img src="https://raw.githubusercontent.com/vivaminima/vivaminima/main/img/checklist-stop.png" width="480" alt="Checklist Stop Pro"></a>
 
